@@ -1,4 +1,4 @@
-export function chunkText(text: string, maxChunkSize: number = 1000, overlap: number = 100): string[] {
+export function chunkText(text: string, maxChunkSize: number = 4000, overlap: number = 400): string[] {
     if (!text) return [];
 
     const chunks: string[] = [];
