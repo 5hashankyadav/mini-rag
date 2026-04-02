@@ -2,12 +2,6 @@
 
 A lightweight Retrieval-Augmented Generation system built for the AI Engineer Assessment (Track B).
 
-## Candidate Info
-
--   **Name**: [Your Name]
--   **Resume**: [Link to your resume]
--   **Email**: [Your Email]
-
 ## Architecture
 
 1.  **Ingestion**:
